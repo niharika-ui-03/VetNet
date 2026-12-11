@@ -65,8 +65,11 @@
   function stars(n) { var s = ""; for (var i = 1; i <= 5; i++) s += '<span style="color:' + (i <= n ? "var(--accent)" : "var(--line)") + '">' + paw(18) + "</span>"; return '<span class="fwP" role="img" aria-label="' + n + ' out of 5">' + s + "</span>"; }
   function when(t) { if (!t) return ""; var d = new Date(t); if (isNaN(d)) return esc(String(t).slice(0, 10)); return d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }); }
   var CHECK = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  function ownHtml(t, sm) { return t ? '<div class="fwOwn' + (sm ? " sm" : "") + '"><span class="fwOwnH">' + CHECK + 'VetNet Team <i>replied</i></span><p>' + esc(t) + "</p></div>" : ""; }
-  function cmHtml(c, mi, replyable) { return '<div class="fwCmI' + (c.parent ? " rep" : "") + '"><div class="fwCmH"><b>' + esc(c.name) + "</b>" + (c.time ? "<time>" + when(c.time) + "</time>" : "") + "</div><p>" + esc(c.text) + "</p>" + ownHtml(c.owner, true) + (replyable ? '<button class="fwLink" type="button" data-a="reply" data-id="' + esc(c.fid) + '" data-c="' + esc(c.id) + '" data-n="' + esc(c.name) + '">Reply</button>' : "") + "</div>"; }
+function ownHtml(t, sm) {
+  return t
+    ? '<div class="fwOwn' + (sm ? " sm" : "") + '"><span class="fwOwnH">' + CHECK + 'VetNet | Creator\'s Desk <i>replied</i></span><p>' + esc(t) + "</p></div>"
+    : "";
+}  function cmHtml(c, mi, replyable) { return '<div class="fwCmI' + (c.parent ? " rep" : "") + '"><div class="fwCmH"><b>' + esc(c.name) + "</b>" + (c.time ? "<time>" + when(c.time) + "</time>" : "") + "</div><p>" + esc(c.text) + "</p>" + ownHtml(c.owner, true) + (replyable ? '<button class="fwLink" type="button" data-a="reply" data-id="' + esc(c.fid) + '" data-c="' + esc(c.id) + '" data-n="' + esc(c.name) + '">Reply</button>' : "") + "</div>"; }
   function commentsHtml(x) {
     var tops = x.comments.filter(function (c) { return !c.parent; }), h = '<div class="fwCm">';
     tops.forEach(function (c) { c.fid = x.id; h += cmHtml(c, 0, true); x.comments.filter(function (r) { return r.parent === c.id; }).forEach(function (r) { r.fid = x.id; h += cmHtml(r, 0, false); }); });
