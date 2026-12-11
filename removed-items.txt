@@ -1,0 +1,271 @@
+REMOVED FLASHCARDS (241)
+topic | front -> back | reason
+anat31 | Physis -> Growth plate | dup of anat3
+para16 | Cysticercus -> Bladder worm | dup of para14
+para26 | Ecdysis -> Moulting | dup of para18
+para37 | Oocyst -> Resistant stage | dup of para34
+micro26 | HS -> Haemorrhagic septicaemia | dup of micro6
+micro33 | AMR -> Antimicrobial resistance | dup of micro14
+micro42 | Colostrum -> First milk with antibodies | dup of micro23
+micro51 | Interferon -> Antiviral cytokine | dup of micro47
+micro55 | FAT -> Fluorescent antibody test | dup of micro45
+micro63 | Prion -> Infectious protein | dup of micro50
+micro64 | TAD -> Transboundary animal disease | dup of micro33
+micro67 | CPE -> Cytopathic effect | dup of micro51
+path22 | Sequestrum -> Dead bone fragment | dup of path7
+path26 | TVT -> Transmissible venereal tumour | dup of path20
+path41 | EPG -> Eggs per gram | dup of path40
+path47 | EPG -> Eggs per gram | dup of path40
+path52 | PAS -> Periodic acid Schiff | dup of path39
+path52 | GMS -> Gomori methenamine silver | dup of path39
+path53 | RBPT -> Rose Bengal plate test | dup of path37
+path53 | ZN -> Ziehl-Neelsen | dup of path35
+pubh10 | PMI -> Post-mortem inspection | dup of pubh9
+pubh12 | WHO -> World Health Organization | dup of pubh5
+pubh13 | MRL -> Maximum residue limit | dup of pubh7
+pubh14 | CCP -> Critical control point | dup of pubh11
+pubh14 | GMP -> Good manufacturing practice | dup of pubh6
+pubh18 | GIS -> Geographic information system | dup of pubh17
+pubh21 | PPE -> Personal protective equipment | dup of pubh11
+pubh21 | WHO -> World Health Organization | dup of pubh5
+pubh22 | JE -> Japanese encephalitis | dup of pubh21
+pubh26 | HUS -> Haemolytic uraemic syndrome | dup of pubh12
+pubh26 | WHO -> World Health Organization | dup of pubh5
+pubh30 | SRM -> Specified risk material | dup of pubh11
+pubh31 | IDSP -> Integrated Disease Surveillance Programme | dup of pubh18
+pubh31 | NIVEDI -> National Institute of Veterinary Epidemiology and Disease Informatics | dup of pubh18
+pubh32 | POP -> Persistent organic pollutant | dup of pubh13
+pubh34 | BIS -> Bureau of Indian Standards | dup of pubh15
+pubh35 | CPCB -> Central Pollution Control Board | dup of pubh33
+pubh36 | BSL -> Biosafety level | dup of pubh13
+pubh37 | CMT -> California Mastitis Test | dup of pubh7
+pubh37 | SCC -> Somatic cell count | dup of pubh7
+pubh37 | FSSAI -> Food Safety and Standards Authority of India | dup of pubh15
+pubh39 | OR -> Odds ratio | dup of pubh19
+pubh39 | RR -> Relative risk | dup of pubh19
+pubh39 | PPV -> Positive predictive value | dup of pubh20
+nutr12 | TDN -> Total digestible nutrients | dup of nutr1
+nutr16 | CP -> Crude protein | dup of nutr12
+nutr16 | CF -> Crude fibre | dup of nutr12
+nutr16 | NDF -> Neutral detergent fibre | dup of nutr8
+nutr17 | UMMB -> Urea molasses mineral block | dup of nutr5
+nutr18 | UMMB -> Urea molasses mineral block | dup of nutr5
+nutr18 | DM -> Dry matter | dup of nutr7
+nutr19 | DM -> Dry matter | dup of nutr7
+nutr19 | TMR -> Total mixed ration | dup of nutr17
+nutr23 | ICAR -> Indian Council of Agricultural Research | dup of nutr7
+nutr23 | NRC -> National Research Council | dup of nutr7
+nutr23 | DMI -> Dry matter intake | dup of nutr6
+nutr23 | BIS -> Bureau of Indian Standards | dup of nutr9
+nutr24 | FCM -> Fat corrected milk | dup of nutr23
+nutr24 | ME -> Metabolisable energy | dup of nutr13
+nutr25 | DM -> Dry matter | dup of nutr7
+nutr25 | CP -> Crude protein | dup of nutr12
+nutr25 | TDN -> Total digestible nutrients | dup of nutr1
+nutr25 | NR -> Nutritive ratio | dup of nutr15
+nutr26 | BCS -> Body condition score | dup of nutr24
+nutr26 | TMR -> Total mixed ration | dup of nutr17
+nutr26 | DCAD -> Dietary cation-anion difference | dup of nutr9
+nutr27 | NPN -> Non-protein nitrogen | dup of nutr8
+nutr27 | BCS -> Body condition score | dup of nutr24
+nutr27 | VFA -> Volatile fatty acids | dup of nutr8
+nutr28 | DM -> Dry matter | dup of nutr7
+nutr28 | EE -> Ether extract | dup of nutr16
+nutr28 | CF -> Crude fibre | dup of nutr12
+nutr28 | NFE -> Nitrogen free extract | dup of nutr16
+nutr29 | UMMB -> Urea molasses mineral block | dup of nutr5
+nutr29 | ICAR -> Indian Council of Agricultural Research | dup of nutr7
+nutr30 | ME -> Metabolisable energy | dup of nutr13
+nutr30 | DE -> Digestible energy | dup of nutr13
+nutr30 | NRC -> National Research Council | dup of nutr7
+nutr30 | BIS -> Bureau of Indian Standards | dup of nutr9
+nutr31 | FCR -> Feed conversion ratio | dup of nutr7
+nutr32 | VFA -> Volatile fatty acids | dup of nutr8
+nutr32 | DE -> Digestible energy | dup of nutr13
+nutr33 | FCR -> Feed conversion ratio | dup of nutr7
+nutr33 | AMEn -> Apparent metabolisable energy nitrogen corrected | dup of nutr30
+nutr33 | DCP -> Dicalcium phosphate | dup of nutr9
+nutr34 | BCS -> Body condition score | dup of nutr24
+nutr34 | CP -> Crude protein | dup of nutr12
+nutr35 | LP -> Linear programming | dup of nutr25
+nutr35 | FCR -> Feed conversion ratio | dup of nutr7
+nutr35 | CP -> Crude protein | dup of nutr12
+gen9 | df -> Degrees of freedom | dup of gen6
+gen22 | MOET -> Multiple ovulation and embryo transfer | dup of gen3
+gen23 | L -> Generation interval | dup of gen19
+gen23 | FCR -> Feed conversion ratio | dup of gen18
+gen23 | BLUP -> Best linear unbiased prediction | dup of gen22
+gen24 | QTL -> Quantitative trait locus | dup of gen14
+gen24 | SNP -> Single nucleotide polymorphism | dup of gen14
+gen25 | Ne -> Effective population size | dup of gen16
+gen26 | MS -> Mean square | dup of gen6
+gen26 | SE -> Standard error | dup of gen6
+gen27 | cM -> Centimorgan | dup of gen14
+gen27 | HWE -> Hardy-Weinberg equilibrium | dup of gen16
+gen28 | EBV -> Estimated breeding value | dup of gen22
+gen28 | MS -> Mean square | dup of gen6
+gen28 | PTA -> Predicted transmitting ability | dup of gen22
+gen28 | F -> Inbreeding coefficient | dup of gen20
+lpm8 | CRP -> Common resource property | manual
+lpm9 | DM -> Dry matter | dup of lpm5
+lpm10 | DM -> Dry matter | dup of lpm5
+lpm10 | FYM -> Farmyard manure | dup of lpm9
+lpm13 | AFC -> Age at first calving | dup of lpm12
+lpm13 | CI -> Calving interval | dup of lpm12
+lpm13 | TMR -> Total mixed ration | dup of lpm10
+lpm14 | SNF -> Solids not fat | dup of lpm12
+lpm14 | AI -> Artificial insemination | dup of lpm6
+lpm17 | CZA -> Central Zoo Authority | dup of lpm16
+lpm17 | BCS -> Body condition score | dup of lpm6
+lpm22 | DOC -> Day-old chick | dup of lpm21
+lpm23 | HDP -> Hen-day production | dup of lpm21
+lpm23 | FCR -> Feed conversion ratio | dup of lpm22
+lpm24 | BIS -> Bureau of Indian Standards | dup of lpm11
+lpm25 | PM -> Post-mortem | dup of lpm7
+lpm26 | DOC -> Day-old chick | dup of lpm21
+lpm27 | FCR -> Feed conversion ratio | dup of lpm22
+lpm27 | AI -> Avian influenza | dup of lpm25
+lpm28 | KC -> Khaki Campbell | dup of lpm21
+lpm28 | AI -> Artificial insemination | dup of lpm6
+lpm29 | IAEC -> Institutional Animal Ethics Committee | dup of lpm18
+lpm30 | FCR -> Feed conversion ratio | dup of lpm22
+lpm30 | CP -> Crude protein | dup of lpm24
+lpm31 | BCS -> Body condition score | dup of lpm6
+lpm32 | FCR -> Feed conversion ratio | dup of lpm22
+lpm32 | AI -> Artificial insemination | dup of lpm6
+lpm34 | TB -> Thoroughbred | dup of lpm33
+lpm34 | IM -> Intramuscular | dup of lpm7
+lpm34 | DM -> Dry matter | dup of lpm5
+lpm34 | BW -> Body weight | dup of lpm13
+lpm35 | BCS -> Body condition score | dup of lpm6
+lpm35 | PM -> Post-mortem | dup of lpm7
+lpm35 | RFID -> Radio frequency identification | dup of lpm6
+lpm36 | DM -> Dry matter | dup of lpm5
+lpm36 | FYM -> Farmyard manure | dup of lpm9
+lpm37 | ROI -> Return on investment | dup of lpm35
+lpm38 | CZA -> Central Zoo Authority | dup of lpm16
+lpm38 | PPE -> Personal protective equipment | dup of lpm17
+lpm38 | SOP -> Standard operating procedure | dup of lpm17
+lpm38 | PM -> Post-mortem | dup of lpm7
+lpm39 | FCR -> Feed conversion ratio | dup of lpm22
+lpm40 | DPR -> Detailed project report | dup of lpm35
+lpm40 | ROI -> Return on investment | dup of lpm35
+lpm40 | PS -> Parent stock | dup of lpm23
+lpm41 | BW -> Body weight | dup of lpm13
+lpm41 | RFID -> Radio frequency identification | dup of lpm6
+lpm42 | FCR -> Feed conversion ratio | dup of lpm22
+lpm42 | TPR -> Temperature, pulse, respiration | dup of lpm37
+lpt6 | SNF -> Solids not fat | dup of lpt5
+lpt7 | FSSAI -> Food Safety and Standards Authority of India | dup of lpt5
+lpt10 | FFA -> Free fatty acids | dup of lpt6
+lpt10 | SMP -> Skim milk powder | dup of lpt9
+lpt11 | BOD -> Biochemical oxygen demand | dup of lpt7
+lpt13 | CY -> Clean yield | dup of lpt12
+lpt13 | VM -> Vegetable matter | dup of lpt12
+lpt13 | FD -> Fibre diameter | dup of lpt12
+lpt13 | SL -> Staple length | dup of lpt12
+lpt15 | AM -> Ante-mortem | dup of lpt14
+lpt15 | PM -> Post-mortem | dup of lpt14
+lpt15 | PCA -> Prevention of Cruelty to Animals | dup of lpt14
+lpt16 | BOD -> Biochemical oxygen demand | dup of lpt7
+lpt17 | FFA -> Free fatty acids | dup of lpt6
+lpt17 | TS -> Total solids | dup of lpt6
+lpt20 | CCP -> Critical control point | dup of lpt14
+lpt22 | CLR -> Corrected lactometer reading | dup of lpt6
+lpt22 | TS -> Total solids | dup of lpt6
+lpt23 | CY -> Clean yield | dup of lpt12
+lpt23 | FD -> Fibre diameter | dup of lpt12
+lpt24 | DP -> Dressing percentage | dup of lpt16
+lpt24 | MBR -> Meat-bone ratio | dup of lpt16
+lpt25 | HU -> Haugh unit | dup of lpt21
+lpt25 | YI -> Yolk index | dup of lpt21
+lpt25 | MAP -> Modified atmosphere packaging | dup of lpt19
+gyn8 | CL -> Corpus luteum | dup of gyn6
+gyn9 | UTJ -> Utero-tubal junction | dup of gyn6
+gyn10 | GnRH -> Gonadotrophin releasing hormone | dup of gyn7
+gyn10 | LH -> Luteinising hormone | dup of gyn7
+gyn11 | IFN-t -> Interferon tau | dup of gyn8
+gyn12 | CL -> Corpus luteum | dup of gyn6
+gyn14 | BHV-1 -> Bovine herpesvirus 1 | dup of gyn13
+gyn15 | BCS -> Body condition score | dup of gyn7
+gyn15 | P4 -> Progesterone | dup of gyn9
+gyn17 | MOET -> Multiple ovulation and embryo transfer | dup of gyn5
+gyn19 | BCS -> Body condition score | dup of gyn7
+gyn19 | eCG -> Equine chorionic gonadotropin | dup of gyn18
+gyn20 | AI -> Artificial insemination | dup of gyn9
+gyn21 | LH -> Luteinising hormone | dup of gyn7
+gyn22 | CL -> Corpus luteum | dup of gyn6
+gyn23 | IFN-t -> Interferon tau | dup of gyn8
+gyn23 | eCG -> Equine chorionic gonadotropin | dup of gyn18
+gyn23 | CL -> Corpus luteum | dup of gyn6
+gyn24 | PAG -> Pregnancy-associated glycoprotein | dup of gyn11
+gyn24 | IFN-t -> Interferon tau | dup of gyn8
+gyn25 | BHV-1 -> Bovine herpesvirus 1 | dup of gyn13
+gyn25 | BVD -> Bovine viral diarrhoea | dup of gyn14
+gyn25 | PGF2a -> Prostaglandin F2 alpha | dup of gyn8
+gyn25 | PRRS -> Porcine reproductive and respiratory syndrome | dup of gyn20
+gyn25 | EHV -> Equine herpesvirus | dup of gyn18
+gyn27 | PGF2a -> Prostaglandin F2 alpha | dup of gyn8
+gyn27 | E2 -> Oestradiol | dup of gyn8
+gyn28 | NEB -> Negative energy balance | dup of gyn15
+gyn29 | CS -> Caesarean section | dup of gyn26
+gyn30 | EA -> Epidural anaesthesia | dup of gyn29
+gyn31 | CS -> Caesarean section | dup of gyn26
+gyn31 | GA -> General anaesthesia | dup of gyn26
+gyn31 | EA -> Epidural anaesthesia | dup of gyn29
+gyn31 | OHE -> Ovariohysterectomy | dup of gyn21
+gyn33 | GnRH -> Gonadotrophin releasing hormone | dup of gyn7
+gyn33 | LH -> Luteinising hormone | dup of gyn7
+gyn33 | FSH -> Follicle stimulating hormone | dup of gyn7
+gyn35 | AV -> Artificial vagina | dup of gyn34
+gyn35 | EEJ -> Electro-ejaculator | dup of gyn34
+gyn36 | AI -> Artificial insemination | dup of gyn9
+gyn37 | IC -> Impotentia coeundi | dup of gyn34
+gyn37 | IG -> Impotentia generandi | dup of gyn34
+gyn37 | TVT -> Transmissible venereal tumour | dup of gyn21
+gyn38 | BSE -> Breeding soundness evaluation | dup of gyn37
+gyn38 | SC -> Scrotal circumference | dup of gyn33
+gyn38 | CASA -> Computer assisted semen analysis | dup of gyn35
+gyn39 | CL -> Corpus luteum | dup of gyn6
+gyn39 | USG -> Ultrasonography | dup of gyn24
+gyn39 | OHE -> Ovariohysterectomy | dup of gyn21
+gyn40 | EDD -> Expected date of delivery | dup of gyn23
+gyn40 | USG -> Ultrasonography | dup of gyn24
+gyn40 | PPP -> Presentation, position, posture | dup of gyn29
+gyn40 | FT -> Fetotomy | dup of gyn30
+gyn40 | CS -> Caesarean section | dup of gyn26
+gyn41 | MSP -> Minimum standard protocol | manual
+gyn41 | AV -> Artificial vagina | dup of gyn34
+gyn41 | LN2 -> Liquid nitrogen | dup of gyn36
+gyn41 | BSE -> Breeding soundness evaluation | dup of gyn37
+gyn41 | MOET -> Multiple ovulation and embryo transfer | dup of gyn5
+surg33 | Mac thrombosis -> Aortic-iliac thrombosis | manual
+farm24 | Rendering -> Processing carcasses into products | dup of farm5
+
+REMOVED MCQs (25)
+topic | question -> correct option | reason
+micro1 | Who developed pasteurisation? -> Pasteur | answer given away in question
+anat9 | The ox has no ____ -> Upper incisors | exact duplicate of anat6
+phys37 | Fertilisation occurs in the ____ -> Ampulla | exact duplicate of anat24
+pharm34 | Tetracyclines are chelated by ____ -> Calcium | exact duplicate of pharm11
+para20 | Syngamus trachea lives in the ____ -> Trachea | answer given away in question
+para40 | Koch's blue bodies are seen in ____ -> Lymph node smears | same stem, different answer elsewhere (ambiguous)
+micro25 | Pseudomonas is ____ -> Oxidase positive | same stem, different answer elsewhere (ambiguous)
+path13 | Blue eye follows ____ -> Immune complexes | same stem, different answer elsewhere (ambiguous)
+path35 | Wooden tongue is ____ -> Actinobacillosis | exact duplicate of path14
+path42 | Bloat line is seen in ____ -> Bloat | answer given away in question
+path43 | Fluorosis affects ____ -> Teeth and bones | exact duplicate of path22
+pubh20 | PPV falls when prevalence ____ -> Falls | answer given away in question
+nutr32 | The horse is a ____ -> Hindgut fermenter | exact duplicate of anat21
+gen11 | Excel function for correlation is ____ -> CORREL | answer given away in question
+gen12 | Crossing over occurs in ____ -> Pachytene | same stem, different answer elsewhere (ambiguous)
+gen24 | Tolerance means ____ -> Limiting damage from infection | same stem, different answer elsewhere (ambiguous)
+lpt21 | Haugh unit measures ____ -> Albumen quality | exact duplicate of lpt3
+surg27 | Colic is ____ -> A sign | same stem, different answer elsewhere (ambiguous)
+surg29 | A vasectomised male ____ -> Is sterile but sexually active | same stem, different answer elsewhere (ambiguous)
+med14 | Nephrotic syndrome includes ____ -> Proteinuria and oedema | same stem, different answer elsewhere (ambiguous)
+med14 | Ethylene glycol causes ____ -> Acute kidney injury | same stem, different answer elsewhere (ambiguous)
+med19 | Vitamin A deficiency causes ____ -> Night blindness | same stem, different answer elsewhere (ambiguous)
+med31 | Johne's disease causes ____ -> Chronic diarrhoea without fever | same stem, different answer elsewhere (ambiguous)
+med46 | Haemonchus contortus is a ____ -> Blood-sucking abomasal worm | same stem, different answer elsewhere (ambiguous)
+med46 | The Baermann technique recovers ____ -> Lungworm larvae | exact duplicate of para5

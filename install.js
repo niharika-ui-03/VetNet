@@ -3,9 +3,9 @@
   "use strict";
   var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
   if (standalone) return;
-  var deferred = null, btn, sheet;
+  var deferred = window.__vnDip || null, btn, sheet, waiting = false;
   var css = "#dlBtn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:999px;border:1px solid var(--line,#ccc);background:var(--accent,#44693a);color:#fff;cursor:pointer;padding:0;flex:none}" +
-    "#dlBtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}" +
+    "#dlBtn.busy{opacity:.6}#dlBtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}" +
     "@media (min-width:861px){#dlBtn{width:auto;padding:0 16px;gap:8px;height:40px;font:700 14px var(--f-ui,system-ui)}}" +
     "#dlSheet{position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.5);display:flex;align-items:flex-end}" +
     "#dlSheet .b{width:100%;background:var(--card,#fff);color:var(--ink,#111);border-radius:22px 22px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom));font-family:var(--f-ui,system-ui)}" +
@@ -18,26 +18,33 @@
     "#dlSheet button{width:100%;min-height:48px;border:0;border-radius:14px;background:var(--accent,#44693a);color:#fff;font:700 1rem var(--f-ui,system-ui);cursor:pointer}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
-  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; });
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; window.__vnDip = e; if (waiting) { waiting = false; go(); } });
   window.addEventListener("appinstalled", function () { if (btn) btn.remove(); close(); });
 
   function close() { if (sheet) { sheet.remove(); sheet = null; } }
   function guide() {
-    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent), wv = /; wv\)|FBAN|FBAV|Instagram|Line\//i.test(navigator.userAgent);
     sheet = document.createElement("div"); sheet.id = "dlSheet";
     var desk = window.matchMedia("(min-width:861px)").matches;
     sheet.innerHTML = '<div class="b"><img src="icon-192.png" alt=""><h3>Install VetNet</h3><p>Add VetNet as an app. It opens in its own window, even without internet.</p>' +
-      (ios ? "<ol><li>Tap the <b>Share</b> button in Safari.</li><li>Choose <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>"
+      (wv ? '<p><b>This page is open inside another app.</b> Open it in <b>Chrome</b> (tap the &#8942; menu, then <b>Open in Chrome</b>) and press Install again.</p>' : ios ? "<ol><li>Tap the <b>Share</b> button in Safari.</li><li>Choose <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>"
        : desk ? '<div class="hint">&#8599;&nbsp; Click the <b>install icon</b> at the right end of the address bar (top right), then press <b>Install</b>.</div><p>No icon there? Open the browser menu (&#8942;) and choose <b>Install VetNet</b> or <b>Apps &rarr; Install this site as an app</b>.</p>'
        : "<ol><li>Tap the <b>&#8942;</b> menu in Chrome (top right).</li><li>Choose <b>Install app</b> or <b>Add to Home screen</b>.</li><li>Tap <b>Install</b>.</li></ol>") +
       '<button type="button">Got it</button></div>';
     sheet.addEventListener("click", function (e) { if (e.target === sheet || e.target.tagName === "BUTTON") close(); });
     document.body.appendChild(sheet);
   }
+  function go() {
+    var d = deferred; if (!d) return;
+    if (btn) btn.classList.remove("busy");
+    d.prompt();
+    d.userChoice.then(function (r) { deferred = null; window.__vnDip = null; if (r && r.outcome === "accepted" && btn) btn.remove(); });
+  }
   function click() {
-    if (!deferred) return guide();
-    deferred.prompt();
-    deferred.userChoice.then(function (r) { deferred = null; if (r && r.outcome === "accepted" && btn) btn.remove(); });
+    if (deferred) return go();
+    /* the browser has not offered the install yet: wait a moment for it before showing any steps */
+    if (waiting) return; waiting = true; if (btn) btn.classList.add("busy");
+    setTimeout(function () { if (!waiting) return; waiting = false; if (btn) btn.classList.remove("busy"); if (deferred) go(); else guide(); }, 2500);
   }
   function build() {
     var bar = document.querySelector(".topbar"); if (!bar || document.getElementById("dlBtn")) return;
